@@ -88,5 +88,5 @@ The goal is to simulate a **real-world business intelligence scenario** where st
 ---
 ## 👨‍💻 Author
 
-- Thiya
+- Thiyagheeswari G
 - Data Analyst | SQL | Excel | Business Intelligence
