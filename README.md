@@ -2,7 +2,7 @@
 
 > **A full-stack Data Analyst portfolio project showcasing SQL-driven insights, KPI design, and interactive dashboarding using MS Excel.**
 
-![Pizza Sales Dashboard](assets/pizza_dashboard.png)
+![Pizza Sales Dashboard](Dashboard.png)
 
 ---
 
